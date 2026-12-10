@@ -1,0 +1,16 @@
+{
+  "name": "drones-multiobjetivo-daa",
+  "version": "1.0.0",
+  "description": "Actividad 2 - Planificacion multiobjetivo de rutas de drones en entornos urbanos (Diseno Avanzado de Algoritmos)",
+  "type": "module",
+  "scripts": {
+    "run": "node run.js",
+    "generate": "node common/generator.js",
+    "experiments": "node experiments/run_experiments.js",
+    "solve": "node run.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

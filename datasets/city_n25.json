@@ -1,0 +1,415 @@
+{
+  "name": "city_n25",
+  "description": "Instancia urbana sintética reproducible con N=25 destinos y 6 zonas no-fly",
+  "seed": 202625,
+  "map_size": 1000,
+  "battery_capacity": 1250,
+  "safety_margin": 4.5,
+  "wind": {
+    "x": 0.14,
+    "y": -0.09
+  },
+  "hub": {
+    "id": 0,
+    "name": "Hub Central",
+    "x": 500,
+    "y": 500
+  },
+  "destinations": [
+    {
+      "id": 1,
+      "name": "D1",
+      "x": 781,
+      "y": 484,
+      "demand_kg": 2.25
+    },
+    {
+      "id": 2,
+      "name": "D2",
+      "x": 813,
+      "y": 534,
+      "demand_kg": 1.95
+    },
+    {
+      "id": 3,
+      "name": "D3",
+      "x": 900,
+      "y": 680,
+      "demand_kg": 2.87
+    },
+    {
+      "id": 4,
+      "name": "D4",
+      "x": 669,
+      "y": 576,
+      "demand_kg": 2.18
+    },
+    {
+      "id": 5,
+      "name": "D5",
+      "x": 759,
+      "y": 820,
+      "demand_kg": 2.78
+    },
+    {
+      "id": 6,
+      "name": "D6",
+      "x": 562,
+      "y": 652,
+      "demand_kg": 0.99
+    },
+    {
+      "id": 7,
+      "name": "D7",
+      "x": 581,
+      "y": 907,
+      "demand_kg": 2.75
+    },
+    {
+      "id": 8,
+      "name": "D8",
+      "x": 507,
+      "y": 926,
+      "demand_kg": 1.44
+    },
+    {
+      "id": 9,
+      "name": "D9",
+      "x": 412,
+      "y": 870,
+      "demand_kg": 1.75
+    },
+    {
+      "id": 10,
+      "name": "D10",
+      "x": 345,
+      "y": 896,
+      "demand_kg": 2.5
+    },
+    {
+      "id": 11,
+      "name": "D11",
+      "x": 174,
+      "y": 759,
+      "demand_kg": 2.03
+    },
+    {
+      "id": 12,
+      "name": "D12",
+      "x": 165,
+      "y": 670,
+      "demand_kg": 1.38
+    },
+    {
+      "id": 13,
+      "name": "D13",
+      "x": 55,
+      "y": 431,
+      "demand_kg": 2.95
+    },
+    {
+      "id": 14,
+      "name": "D14",
+      "x": 138,
+      "y": 353,
+      "demand_kg": 2.2
+    },
+    {
+      "id": 15,
+      "name": "D15",
+      "x": 110,
+      "y": 456,
+      "demand_kg": 1.28
+    },
+    {
+      "id": 16,
+      "name": "D16",
+      "x": 223,
+      "y": 361,
+      "demand_kg": 2.36
+    },
+    {
+      "id": 17,
+      "name": "D17",
+      "x": 339,
+      "y": 167,
+      "demand_kg": 2.21
+    },
+    {
+      "id": 18,
+      "name": "D18",
+      "x": 344,
+      "y": 91,
+      "demand_kg": 2.68
+    },
+    {
+      "id": 19,
+      "name": "D19",
+      "x": 496,
+      "y": 243,
+      "demand_kg": 2.62
+    },
+    {
+      "id": 20,
+      "name": "D20",
+      "x": 616,
+      "y": 107,
+      "demand_kg": 2.24
+    },
+    {
+      "id": 21,
+      "name": "D21",
+      "x": 535,
+      "y": 355,
+      "demand_kg": 2.9
+    },
+    {
+      "id": 22,
+      "name": "D22",
+      "x": 674,
+      "y": 131,
+      "demand_kg": 1.59
+    },
+    {
+      "id": 23,
+      "name": "D23",
+      "x": 805,
+      "y": 338,
+      "demand_kg": 2.35
+    },
+    {
+      "id": 24,
+      "name": "D24",
+      "x": 763,
+      "y": 386,
+      "demand_kg": 1.61
+    },
+    {
+      "id": 25,
+      "name": "D25",
+      "x": 892,
+      "y": 327,
+      "demand_kg": 1.8
+    }
+  ],
+  "charging_stations": [
+    {
+      "id": "C1",
+      "name": "Estación Suroeste",
+      "x": 180,
+      "y": 180
+    },
+    {
+      "id": "C2",
+      "name": "Estación Sureste",
+      "x": 830,
+      "y": 190
+    },
+    {
+      "id": "C3",
+      "name": "Estación Noroeste",
+      "x": 180,
+      "y": 820
+    },
+    {
+      "id": "C4",
+      "name": "Estación Noreste",
+      "x": 830,
+      "y": 820
+    }
+  ],
+  "no_fly_zones": [
+    {
+      "id": "NFZ_1",
+      "name": "Helipuerto Hospital Central",
+      "type": "hospital_helipad",
+      "risk_radius": 105,
+      "risk_intensity": 2.2,
+      "vertices": [
+        {
+          "x": 310,
+          "y": 560
+        },
+        {
+          "x": 430,
+          "y": 565
+        },
+        {
+          "x": 445,
+          "y": 685
+        },
+        {
+          "x": 330,
+          "y": 710
+        },
+        {
+          "x": 285,
+          "y": 630
+        }
+      ]
+    },
+    {
+      "id": "NFZ_2",
+      "name": "Estadio Municipal y Recinto Ferial",
+      "type": "stadium",
+      "risk_radius": 110,
+      "risk_intensity": 2.4,
+      "vertices": [
+        {
+          "x": 585,
+          "y": 300
+        },
+        {
+          "x": 725,
+          "y": 310
+        },
+        {
+          "x": 745,
+          "y": 425
+        },
+        {
+          "x": 610,
+          "y": 445
+        },
+        {
+          "x": 565,
+          "y": 370
+        }
+      ]
+    },
+    {
+      "id": "NFZ_3",
+      "name": "Edificio Gubernamental / Seguridad",
+      "type": "government",
+      "risk_radius": 95,
+      "risk_intensity": 2,
+      "vertices": [
+        {
+          "x": 265,
+          "y": 245
+        },
+        {
+          "x": 395,
+          "y": 230
+        },
+        {
+          "x": 415,
+          "y": 345
+        },
+        {
+          "x": 295,
+          "y": 365
+        }
+      ]
+    },
+    {
+      "id": "NFZ_4",
+      "name": "Subestación Eléctrica Noreste",
+      "type": "power_substation",
+      "risk_radius": 90,
+      "risk_intensity": 1.9,
+      "vertices": [
+        {
+          "x": 620,
+          "y": 610
+        },
+        {
+          "x": 745,
+          "y": 600
+        },
+        {
+          "x": 760,
+          "y": 710
+        },
+        {
+          "x": 640,
+          "y": 725
+        }
+      ]
+    },
+    {
+      "id": "NFZ_5",
+      "name": "Campus Escolar Sur",
+      "type": "school_campus",
+      "risk_radius": 95,
+      "risk_intensity": 2.1,
+      "vertices": [
+        {
+          "x": 435,
+          "y": 115
+        },
+        {
+          "x": 555,
+          "y": 105
+        },
+        {
+          "x": 565,
+          "y": 205
+        },
+        {
+          "x": 445,
+          "y": 215
+        }
+      ]
+    },
+    {
+      "id": "NFZ_6",
+      "name": "Torre de Telecomunicaciones Norte",
+      "type": "telecom_tower",
+      "risk_radius": 85,
+      "risk_intensity": 1.8,
+      "vertices": [
+        {
+          "x": 455,
+          "y": 790
+        },
+        {
+          "x": 575,
+          "y": 785
+        },
+        {
+          "x": 585,
+          "y": 880
+        },
+        {
+          "x": 465,
+          "y": 890
+        }
+      ]
+    }
+  ],
+  "risk_zones": [
+    {
+      "id": "RZ_1",
+      "name": "Avenida Comercial Centro",
+      "x": 500,
+      "y": 420,
+      "radius": 135,
+      "intensity": 6.5
+    },
+    {
+      "id": "RZ_2",
+      "name": "Plaza Mayor y Mercado",
+      "x": 375,
+      "y": 495,
+      "radius": 120,
+      "intensity": 5.5
+    },
+    {
+      "id": "RZ_3",
+      "name": "Distrito Universitario",
+      "x": 645,
+      "y": 520,
+      "radius": 125,
+      "intensity": 5.2
+    },
+    {
+      "id": "RZ_4",
+      "name": "Estación Intermodal",
+      "x": 245,
+      "y": 455,
+      "radius": 105,
+      "intensity": 4.6
+    }
+  ]
+}
