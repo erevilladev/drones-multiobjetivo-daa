@@ -1,4 +1,4 @@
-# Actividad 2 - Planificacion multiobjetivo de rutas de drones
+# Planificacion multiobjetivo de rutas de drones
 
 Proyecto de la asignatura Diseno Avanzado de Algoritmos. Resuelve la planificacion de rutas de drones en entornos urbanos con zonas restringidas (no-fly), consumo de bateria con recargas y optimizacion multiobjetivo (distancia, riesgo y numero de recargas).
 
